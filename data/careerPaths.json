@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Software Engineer",
+    "summary": "Builds and maintains software applications.",
+    "keywords": ["coding", "programming", "technology", "software"],
+    "skills": ["JavaScript", "Python", "problem solving"],
+    "values": ["innovation", "growth", "impact"],
+    "resources": ["FreeCodeCamp JavaScript course", "CS50x by Harvard", "LeetCode practice"]
+  },
+  {
+    "title": "UX/UI Designer",
+    "summary": "Designs user interfaces and user experiences.",
+    "keywords": ["design", "creative", "user experience", "interface"],
+    "skills": ["Figma", "wireframing", "visual design"],
+    "values": ["empathy", "creativity", "collaboration"],
+    "resources": ["Google UX Design Certificate", "Interaction Design Foundation", "Adobe XD tutorials"]
+  },
+  {
+    "title": "Data Analyst",
+    "summary": "Extracts insights from data and shapes decisions.",
+    "keywords": ["data", "analytics", "statistics"],
+    "skills": ["Excel", "SQL", "Python"],
+    "values": ["accuracy", "analysis", "clarity"],
+    "resources": ["Coursera Data Analysis", "Kaggle micro-courses", "DataCamp"]
+  }
+]
